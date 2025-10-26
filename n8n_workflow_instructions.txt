@@ -1,0 +1,9 @@
+If you want, I will prepare an n8n workflow JSON that:
+- Receives webhook requests with brand data
+- Calls OpenAI/GPT to generate prompts and bios
+- Calls image APIs (Leonardo/DALL·E/StableDiffusion) to generate 3 logos
+- Generates QR code via qrserver API
+- Composes business card image via image composition
+- Returns payload to the website
+
+Reply 'SEND WORKFLOW' and I'll prepare the JSON for import into n8n.
